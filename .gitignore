@@ -1,0 +1,7 @@
+# Local / generated files — never publish
+.DS_Store
+*.log
+*.bak
+*.tmp
+.env
+.env.*
