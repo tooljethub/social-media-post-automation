@@ -19,3 +19,6 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 ### Notes
 - ToolJet Hub (tooljethub.com, 200 free calculators, 12 hubs) is not affiliated with the ToolJet low-code platform.
 - This repository contains no API keys, tokens or passwords.
+
+## 2026-12-16
+Issue templates (bug/feature/config) and SVG social-preview/demo assets added.
