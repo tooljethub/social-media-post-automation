@@ -16,7 +16,7 @@ done
 
 # 2. README keywords + identity
 for kw in "social media automation" "post scheduler" "content calendar" "Pinterest Pins" \
-  "YouTube Community posts" "200 free" "12 hubs" "not affiliated with the ToolJet low-code"; do
+  "YouTube Community posts" "200+ free" "12 hubs" "not affiliated with the ToolJet low-code"; do
   grep -qi -- "$kw" README.md && ok "README keyword: $kw" || bad "README missing keyword: $kw"
 done
 

@@ -4,16 +4,16 @@
 
 > A practical **social media automation** playbook for running a **post scheduler** and **content calendar** without spam: one post per tool per platform across **Facebook, Instagram, Pinterest Pins and YouTube Community posts**, about **7 posts per day** at divided times, researched keywords used naturally in titles, tags and descriptions, and the exact canonical URL on every post.
 
-Built and proven on [ToolJet Hub](https://tooljethub.com/) — **200 free online calculators in 12 hubs** (Paid Ads, E-Commerce, SaaS & Startup, Business Finance, SEO & Content, Social & Email, Agency & Freelance, Brand & Legal, Real Estate & Property, Everyday/Date/Personal Finance, Health & Fitness, Math & Education).
+Built and proven on [ToolJet Hub](https://tooljethub.com/) — **200+ free online calculators in 12 hubs** (Paid Ads, E-Commerce, SaaS & Startup, Business Finance, SEO & Content, Social & Email, Agency & Freelance, Brand & Legal, Real Estate & Property, Everyday/Date/Personal Finance, Health & Fitness, Math & Education).
 
 > **Not affiliated:** ToolJet Hub (tooljethub.com) is a free-calculators site and is **not affiliated with the ToolJet low-code platform**.
 
 ## Why this repo exists
 
-Posting 200 tools on 4 platforms means **800 posts**. Done by hand from memory, that becomes duplicates, wrong URLs, keyword stuffing, missed platform limits and spammy repetition. This repo turns it into a system:
+Posting 200+ tools on 4 platforms means **800+ posts**. Done by hand from memory, that becomes duplicates, wrong URLs, keyword stuffing, missed platform limits and spammy repetition. This repo turns it into a system:
 
 - **Social media automation** as a *planning* system — official platform schedulers and official APIs only. No bots that fake engagement, no credential sharing, no unofficial automation that risks an account.
-- A **post scheduler** cadence of ~7 posts/day at divided times, so a full 200-tool round finishes in about a month per platform.
+- A **post scheduler** cadence of ~7 posts/day at divided times, so a full 200+-tool round finishes in about a month per platform.
 - A **content calendar** (CSV-first) where every row is one tool, one platform, one exact canonical URL, one status — auditable before anything is scheduled.
 - **Caption writing** formulas: a motivation hook first, then real hub substance — the 70/20/10 mix below.
 - A **duplicate audit** that proves no tool is posted twice on the same platform and no tool is missed.
@@ -22,7 +22,7 @@ Posting 200 tools on 4 platforms means **800 posts**. Done by hand from memory, 
 ## The locked rules
 
 1. **English posts.** Every caption, title, tag set and description is written in English.
-2. **One post per tool per platform.** 200 tools × 4 platforms (Facebook, Instagram, Pinterest, YouTube Community) = 800 posts per full round. Never the same tool twice on the same platform in a round; never a tool skipped.
+2. **One post per tool per platform.** 200+ tools × 4 platforms (Facebook, Instagram, Pinterest, YouTube Community) = 800+ posts per full round. Never the same tool twice on the same platform in a round; never a tool skipped.
 3. **~7 posts per day, divided times.** Spread across the day (see [docs/cadence-calendar.md](docs/cadence-calendar.md)), never dumped in one burst.
 4. **Researched keywords, used naturally.** The primary keyword for the tool appears naturally in the post title, tags/hashtags and description — written for a human first. No keyword stuffing, no invented search volumes.
 5. **Exact canonical tool URL.** Every post links the tool's one canonical URL (e.g. `https://tooljethub.com/paid-ads-tools/roas-calculator/`), copied from the source of truth — never a guessed, shortened-into-obscurity or duplicate-category URL.
@@ -61,6 +61,7 @@ status log            -- scheduled / published / blocked-by-limit, verified in t
 | [docs/caption-formula.md](docs/caption-formula.md) | Caption formulas per platform: hook, substance, keyword, URL, tags; 70/20/10 mix |
 | [docs/platform-limits.md](docs/platform-limits.md) | Pinterest 100 scheduled / 50 drafts, YouTube daily limit, official-scheduler rules |
 | [docs/publish-checklist.md](docs/publish-checklist.md) | Pre-publish checklist, exact GitHub description and 10 topics for this repo |
+| [docs/social-35-tricks-agent-team-2026-12-20.md](docs/social-35-tricks-agent-team-2026-12-20.md) | Owner-approved 35 social tricks (Google 1-19, YouTube 20-35) + keywords + agent/subagent division, nonstop work, testing loop, user-language final report |
 | [skills/caption-writing/SKILL.md](skills/caption-writing/SKILL.md) | Agent skill: write one platform-ready caption from one calendar row |
 | [skills/schedule-planning/SKILL.md](skills/schedule-planning/SKILL.md) | Agent skill: build the 7/day content calendar from a tools list |
 | [skills/duplicate-audit/SKILL.md](skills/duplicate-audit/SKILL.md) | Agent skill: audit a calendar for duplicates, gaps and wrong URLs |
@@ -113,8 +114,8 @@ No lock-in: these are plain Markdown skills, prompts and checklists — any AI t
 3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
 4. Check the output yourself before publishing anything.
 
-Keywords people search for: social media automation, post scheduler, content calendar, Instagram captions, Pinterest pins, YouTube Community.
+Keywords people search for: social media automation, post scheduler, content calendar, Instagram captions, Pinterest pins, YouTube Community, instagram seo, pinterest seo, caption keywords, answer-first caption, ai visibility check, batch scheduling.
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
-Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
+Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
