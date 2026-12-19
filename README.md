@@ -87,3 +87,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Improvements to cadence math, caption fo
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 ToolJet Hub.
+
+## For AI Agents
+
+Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
