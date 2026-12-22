@@ -1,27 +1,61 @@
-# CodeRabbit configuration for Social Media Post Automation.
-# Takes effect on pull requests when the CodeRabbit app is installed on this
-# repository. Docs: https://docs.coderabbit.ai/reference/configuration
+# CodeRabbit configuration for Social Media Post Automation (ToolJet Hub).
+# Takes effect on pull requests only when the owner installs the
+# CodeRabbit GitHub App: https://github.com/apps/coderabbitai
+# Public repositories get free reviews; config alone runs nothing.
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 language: "en-US"
+tone_instructions: "Be direct and specific; show the exact fix. Prioritise security, wrong numbers and broken links over style. Public text is English only. Never suggest invented statistics or ranking, traffic or income promises."
 early_access: false
+enable_free_tier: true
 reviews:
   profile: "chill"
-  request_changes_workflow: true
+  request_changes_workflow: false
   high_level_summary: true
-  poem: false
   review_status: true
   collapse_walkthrough: true
+  sequence_diagrams: false
+  poem: false
   auto_review:
     enabled: true
+    auto_incremental_review: true
     drafts: false
+    ignore_title_keywords:
+      - "WIP"
+      - "[skip review]"
+  path_filters:
+    - "!**/*.min.js"
+    - "!**/*.min.css"
+    - "!**/*.lock"
+    - "!**/*.png"
+    - "!**/*.jpg"
+    - "!**/*.svg"
+    - "!vendor/**"
+    - "!node_modules/**"
   path_instructions:
     - path: "**/*.md"
       instructions: >
-        Flag any advice that breaks platform rules: duplicate posting, spam tactics, bought engagement, or promises of reach, virality or income.
-    - path: "**/*.md"
+        Flag any advice that breaks platform rules: duplicate posting, spam
+        tactics, bought engagement, mass unsolicited messaging, or promises of
+        reach, virality or income. One post per tool per platform; English public
+        text only.
+    - path: "**/*.csv"
       instructions: >
-        Public text must be English, answer-first and honest: flag invented
-        statistics, ranking/traffic/income promises, keyword stuffing and
-        broken links. Numbers quoted in text must match the code or the
-        worked example they describe.
+        Schedule data: flag duplicate rows for the same tool/platform, broken URLs,
+        non-English post text and dates in the past.
+    - path: "**/*.html"
+      instructions: >
+        Flag missing labels/alt text, trackers and any form that asks users for
+        social-account passwords.
+    - path: "**/*"
+      instructions: >
+        Flag any secret, API key, token, password or credential in files, and any
+        instruction to paste one into chat or commit it. Credentials belong in
+        secure storage or GitHub Secrets only.
 chat:
   auto_reply: true
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - "AGENTS.md"
+      - "AI-RULES.md"
