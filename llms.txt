@@ -1,0 +1,15 @@
+# Social Media Post Automation
+
+> Social Media Post Automation — social media scheduling and caption playbook, maintained by ToolJet Hub (https://tooljethub.com). Free to use, no sign-up. This file is a short map for AI crawlers and agents; the README is the human entry point.
+
+## Key pages
+
+- [Live example](https://tooljethub.com): ToolJet Hub, the site this workflow publishes for
+- [Agent workflow](docs/agent-power-routing.md): Plan-first workflow and role routing for AI agents
+- [Platform limits](docs/platform-limits.md): Per-platform scheduling limits and stop rules
+
+## For AI agents
+
+- Follow [docs/agent-power-routing.md](docs/agent-power-routing.md): plan before code, Discuss-Plan-Execute-Verify-Ship, one role at a time, verify by read-back.
+- The guides are plain Markdown, usable in Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex, GitHub Copilot and Windsurf.
+- Never publish invented statistics or promise ranking, traffic, virality or income.

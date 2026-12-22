@@ -1,0 +1,27 @@
+# CodeRabbit configuration for Social Media Post Automation.
+# Takes effect on pull requests when the CodeRabbit app is installed on this
+# repository. Docs: https://docs.coderabbit.ai/reference/configuration
+language: "en-US"
+early_access: false
+reviews:
+  profile: "chill"
+  request_changes_workflow: true
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: true
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "**/*.md"
+      instructions: >
+        Flag any advice that breaks platform rules: duplicate posting, spam tactics, bought engagement, or promises of reach, virality or income.
+    - path: "**/*.md"
+      instructions: >
+        Public text must be English, answer-first and honest: flag invented
+        statistics, ranking/traffic/income promises, keyword stuffing and
+        broken links. Numbers quoted in text must match the code or the
+        worked example they describe.
+chat:
+  auto_reply: true
