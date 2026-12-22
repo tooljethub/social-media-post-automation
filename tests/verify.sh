@@ -10,7 +10,7 @@ bad()  { echo "FAIL: $1"; fail=1; }
 for f in README.md LICENSE CHANGELOG.md CONTRIBUTING.md \
   docs/cadence-calendar.md docs/caption-formula.md docs/platform-limits.md docs/publish-checklist.md \
   skills/caption-writing/SKILL.md skills/schedule-planning/SKILL.md skills/duplicate-audit/SKILL.md \
-  examples/sample-7-day-calendar.csv examples/caption-template.md tests/verify.sh; do
+  examples/sample-7-day-calendar.csv examples/caption-template.md examples/animated-stat-post.html examples/README.md docs/animated-stat-post.md tests/verify.sh; do
   [ -f "$f" ] && ok "exists $f" || bad "missing $f"
 done
 

@@ -67,6 +67,8 @@ status log            -- scheduled / published / blocked-by-limit, verified in t
 | [skills/duplicate-audit/SKILL.md](skills/duplicate-audit/SKILL.md) | Agent skill: audit a calendar for duplicates, gaps and wrong URLs |
 | [examples/sample-7-day-calendar.csv](examples/sample-7-day-calendar.csv) | Sample 7-day content calendar: 49 rows, 7 posts/day, real ToolJet Hub tools |
 | [examples/caption-template.md](examples/caption-template.md) | Fill-in caption templates for Facebook, Instagram, Pinterest and YouTube Community |
+| [examples/animated-stat-post.html](examples/animated-stat-post.html) | Single-file animated stat post (pinned anime.js count-up, reduced-motion safe) to screen-record or screenshot; see [docs/animated-stat-post.md](docs/animated-stat-post.md) |
+| [examples/README.md](examples/README.md) | Index of all examples |
 | [tests/verify.sh](tests/verify.sh) | Bash verification: files, keywords, CSV shape, duplicates, secret scan |
 
 ## Quick start

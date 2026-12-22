@@ -5,6 +5,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 
 ## [Unreleased]
 
+### Added
+- `examples/animated-stat-post.html`: single-file animated stat post using pinned anime.js 3.2.2 (MIT) from cdnjs, brand colours, English only, final numbers shown immediately for reduced-motion viewers or if the CDN is unavailable.
+- `docs/animated-stat-post.md`: caption/hook note for stat posts, linked from the README and the new `examples/README.md` index.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animated Stat Post Example | ToolJet Hub</title>
+<meta name="description" content="A single-file animated stat post you can screen-record or screenshot for Facebook, Instagram, Pinterest, or YouTube Community. The numbers below are the ROAS worked example (revenue 9,500, ad spend 2,500) — replace them with your tool's own verified example before publishing.">
+<style>
+  :root{--blue:#2563eb;--gold:#f59e0b;--ink:#0f172a;--muted:#475569;--line:#e2e8f0}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f8fafc;color:var(--ink)}
+  main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+  .card{background:#fff;border:1px solid var(--line);border-top:6px solid var(--blue);border-radius:16px;padding:28px;box-shadow:0 8px 24px rgba(15,23,42,.08)}
+  .kicker{color:var(--blue);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+  h1{margin:8px 0;font-size:32px;line-height:1.15} p{color:var(--muted);line-height:1.6}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:24px 0}
+  .stat{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:18px;text-align:center}
+  .stat b{display:block;font-size:36px;color:var(--blue);font-variant-numeric:tabular-nums}
+  .stat span{color:var(--muted);font-size:14px} .gold{color:var(--gold)!important}
+  button{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:700;cursor:pointer}
+  button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  a{color:var(--blue);font-weight:700} .note{font-size:14px} iframe{width:100%;border:0;min-height:520px;border-radius:12px}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+</head>
+<body>
+<main><section class="card" aria-labelledby="page-title">
+<p class="kicker">ToolJet Hub &middot; tooljethub.com</p>
+<h1 id="page-title">One worked example, checked before you post it</h1>
+<p>A single-file animated stat post you can screen-record or screenshot for Facebook, Instagram, Pinterest, or YouTube Community. The numbers below are the ROAS worked example (revenue 9,500, ad spend 2,500) — replace them with your tool's own verified example before publishing.</p>
+<div class="stats">
+  <div class="stat"><b data-count="3.8" data-decimals="2" data-suffix="x" data-final="3.80x">3.80x</b><span>ROAS in the worked example</span></div>
+  <div class="stat"><b class="gold" data-count="200" data-suffix="+" data-final="200+">200+</b><span>Free calculators on ToolJet Hub</span></div>
+  <div class="stat"><b data-count="12" data-final="12">12</b><span>Calculator hubs</span></div>
+</div>
+<p><button id="replay" type="button">Replay animation</button></p>
+<p class="note">Try the free ROAS Calculator: <a href="https://tooljethub.com/paid-ads-tools/roas-calculator/">tooljethub.com/paid-ads-tools/roas-calculator/</a></p>
+<p class="note">Animation: anime.js 3.2.2 (MIT licence), pinned on cdnjs. If the CDN is unavailable, or the viewer prefers reduced motion, the final numbers above are shown immediately with no movement. Edit the <code>data-count</code> values and the visible text together so they always agree.</p>
+</section></main>
+<script>
+
+(function(){
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function finalValues(){
+    document.querySelectorAll("[data-count]").forEach(function(el){
+      el.textContent = el.getAttribute("data-final");
+    });
+  }
+  function play(){
+    if (reduced || typeof window.anime !== "function") { finalValues(); return; }
+    document.querySelectorAll("[data-count]").forEach(function(el){
+      var end = parseFloat(el.getAttribute("data-count"));
+      var decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
+      var suffix = el.getAttribute("data-suffix") || "";
+      var obj = { value: 0 };
+      window.anime({ targets: obj, value: end, duration: 1400, easing: "easeOutCubic",
+        update: function(){ el.textContent = (decimals ? obj.value.toFixed(decimals) : Math.round(obj.value).toLocaleString("en-US")) + suffix; },
+        complete: function(){ el.textContent = el.getAttribute("data-final"); } });
+    });
+  }
+  var btn = document.getElementById("replay");
+  if (btn) btn.addEventListener("click", play);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", play); else play();
+})();
+
+</script>
+</body>
+</html>
